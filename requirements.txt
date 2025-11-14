@@ -1,0 +1,16 @@
+streamlit
+fastapi
+uvicorn
+requests
+pandas
+openai
+python-dotenv
+azure-cognitiveservices-speech
+azure-storage-blob
+xlsxwriter
+python-docx
+PyPDF2
+python-multipart
+pydub
+
+
